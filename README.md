@@ -4,7 +4,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
-A snapshot of my personal skills library (75 skills, synced November 14, 2026).
+A snapshot of my personal skills library (76 skills, synced December 27, 2026).
 
 **Where to start:** Using a coding agent (Claude Code, OpenCode, Codex, …) or comfortable in a terminal? Skip ahead to [Installing into a coding agent](#installing-into-a-coding-agent). Otherwise, start with [Using a skill in a chat assistant](#using-a-skill-in-a-chat-assistant-no-coding-required).
 
@@ -225,11 +225,12 @@ Issues and PRs are welcome. To add or edit a skill, follow the `SKILL.md` format
 | [`explain-math`](./skills/learning/explain-math/) | Load this when you provide mathematical equations or concepts and want them explained simply — step-by-step solutions, techniques, and analogies. |
 | [`explain-terms`](./skills/learning/explain-terms/) | Load this when you have content with advanced or obscure terms and want a glossary — each term with a 2-sentence definition, an analogy, and why it matters. |
 
-### `research/` (2 skills)
+### `research/` (3 skills)
 
 | Skill | Description |
 | --- | --- |
 | [`deep-research`](./skills/research/deep-research/) | Use this when you ask for thorough research, source-backed synthesis, market or technical landscape analysis, or an evidence-based brief. |
+| [`research-mary4beauty`](./skills/research/research-mary4beauty/) | Load this when you want current Mary4Beauty treatment details, prices, directions, or first-visit and booking information. |
 | [`research-synthesis`](./skills/research/research-synthesis/) | Use this when you have multiple sources, notes, files, or search results and want them synthesized into a structured brief, comparison, or recommendation. |
 
 ### `meta/` (6 skills)
